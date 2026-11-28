@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Support &amp; Safety - SafeSpace</title>|
+    <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'><rect width='64' height='64' rx='16' fill='%230284c7'/><path d='M32 13l17 7v12c0 11.5-7.2 20.5-17 24.5-9.8-4-17-13-17-24.5V20l17-7z' fill='none' stroke='%23ffffff' stroke-width='4' stroke-linejoin='round'/><circle cx='32' cy='33' r='5' fill='%23bae6fd'/></svg>">
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+    <nav class="navbar">
+        <div class="logo">🫂 SafeSpace <span>| Support &amp; Safety</span></div>
+        <div class="nav-links">
+            <a href="/home" class="nav-link">🏠 Home</a>
+            <a href="/share" class="nav-link">✍️ Share Experience</a>
+            <a href="/stories" class="nav-link">📖 Peer Warnings</a>
+            <a href="/helpline" class="nav-link active">🛟 Support &amp; Safety</a>
+            <span class="anon-pill">🎭 {{ member_label }}</span>
+            <a href="/logout" class="btn-logout">Exit</a>
+        </div>
+    </nav>
+
+    <section class="card-panel">
+        <h2>🛟 Care &amp; Immediate Safety</h2>
+        <p class="section-sub">Your future is important, not lost money. If mental stress or fear feels heavy, talk here.</p>
+
+        <div class="helpline-box">
+            <h3>🚨 National Cyber Crime Helpline</h3>
+            <div class="helpline-number-badge">📞 Helpline Number: 1930</div>
+            <p>
+                If an online scam, threat, or money loss is affecting your mind or peace, do not carry it alone.
+                Call <strong>1930</strong> or visit <strong>cybercrime.gov.in</strong> with a trusted parent, teacher, or mentor.
+                No money loss or scammer threat is worth harming yourself—your life and future matter deeply.
+            </p>If you are not comfortable to telling your parents, so drop here what happened with you, our team will focus that type of attack immegiately and suspened this type of joblink
+        </div>
+
+        <div class="visual-support-strip">
+            <div class="support-photo-card ai-card">
+                <div class="support-card-overlay">
+                    <strong>🛡️ Don’t Fear Threats</strong>
+                    <p>Save chat/payment screenshots, and tell a trusted adult immediately, if you are not comfortable then drop here do not harm to your ownself. You are not at alone we are with you for listening you, do not jugde you, do not blame yourself, it is not your fault, it is situation that happened with lot of students in india. Please be safe first. Do not take it as much as your mentality are affort it .</p>
+                </div>
+            </div>
+        </div>
+
+        <div class="trap-grid" style="margin-top: 16px;">
+            <div class="trap-item">
+                <strong>💙 You Matter Most</strong>
+                <p>If your mind feels overwhelmed, step away from screens and talk to someone who cares for you.</p>
+            </div>
+            <div class="trap-item">
+                <strong>🛑 Stop Extra Payments</strong>
+                <p>Never pay "recovery", "tax", or "unlock" fees to get lost money back.</p>
+            </div>
+            <div class="trap-item">
+                <strong>📸 Save Proof</strong>
+                <p>Keep transaction IDs, links, and chat screenshots safe for reporting.</p>
+            </div>
+        </div>
+    </section>
+</body>
+</html>

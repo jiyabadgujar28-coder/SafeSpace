@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SafeSpace - Student Entry (18 or Below)</title>
+    <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'><rect width='64' height='64' rx='16' fill='%230284c7'/><path d='M32 13l17 7v12c0 11.5-7.2 20.5-17 24.5-9.8-4-17-13-17-24.5V20l17-7z' fill='none' stroke='%23ffffff' stroke-width='4' stroke-linejoin='round'/><circle cx='32' cy='33' r='5' fill='%23bae6fd'/></svg>">
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body class="warm-bg">
+    <div class="auth-container">
+        <div class="emoji-burst">🫂 🤝 💙 ✨ 🌱 🛡️ 💖 🌸</div>
+        <h1 class="hero-caps">YOU ARE NOT ALONE</h1>
+        <div class="gentle-tag">💙 Here for You • Calm, Safe &amp; Supportive Space 🌟</div>
+
+        {% if error %}
+            <div class="alert-box">{{ error }}</div>
+        {% endif %}
+
+        <form method="POST" action="/">
+            <label for="age">Confirm Your Age (Must be 18 or below):</label>
+            <input type="number" id="age" name="age" min="1" max="100" placeholder="Enter your age (e.g., 16)" required>
+
+            <label class="checkbox-row">
+                <input type="checkbox" name="student_pledge" required>
+                <span>I am a student seeking support or awareness, and I will keep this space respectful.</span>
+            </label>
+
+            <button type="submit" class="btn-primary">Enter Safe Space ✨</button>
+        </form>
+
+        <p class="privacy-note">🔒 Zero personal identity collected • Anonymous Student ID assigned</p>
+    </div>
+</body>
+</html>
